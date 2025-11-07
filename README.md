@@ -26,8 +26,8 @@ Watch this video to get a quick overview of Jesse:
 [![Jesse Overview](https://img.youtube.com/vi/0EqN3OOqeJM/0.jpg)](https://www.youtube.com/watch?v=0EqN3OOqeJM)
 
 ## Why Jesse?
-In short, Jesse is more **accurate** than other solutions, and way more **simple**. 
-In fact, it is so simple that in case you already know Python, you can get started today, in **matter of minutes**, instead of **weeks and months**. 
+In short, Jesse is more **accurate** than other solutions, and much **simpler**. 
+In fact, it is so simple that in case you already know Python, you can get started today, in a **matter of minutes**, instead of **weeks and months**. 
 
 ## Key Features
 
@@ -45,7 +45,7 @@ In fact, it is so simple that in case you already know Python, you can get start
 - 🔔 **Advanced Alerts**: Create real-time alerts within your strategies for effective monitoring.
 - 🤖 **JesseGPT**: Jesse has its own GPT, JesseGPT, that can help you write strategies, optimize them, debug them, and much more.
 - 🔧 **Built-in Code Editor**: Write, edit, and debug your strategies with a built-in code editor.
-- 📺 **Youtube Channel**: Jesse has a Youtube channel with screencast tutorials that go through example strategies step by step.
+- 📺 **YouTube Channel**: Jesse has a Youtube channel with screencast tutorials that go through example strategies step by step.
 
 ## Dive Deeper into Jesse's Capabilities
 
@@ -122,7 +122,7 @@ documentation is **short yet very informative**.
 
 ## What's next?
 
-You can see the project's **[roadmap here](https://docs.jesse.trade/docs/roadmap.html)**. **Subscribe** to our mailing list at [jesse.trade](https://jesse.trade) to get the good stuff as soon they're released. Don't worry, We won't send you spam—Pinky promise.
+You can see the project's **[roadmap here](https://docs.jesse.trade/docs/roadmap.html)**. **Subscribe** to our mailing list at [jesse.trade](https://jesse.trade) to get the good stuff as soon as they're released. Don't worry, we won't send you spam—Pinky promise.
 
 ## Disclaimer
 This software is for educational purposes only. USE THE SOFTWARE AT **YOUR OWN RISK**. THE AUTHORS AND ALL AFFILIATES ASSUME **NO RESPONSIBILITY FOR YOUR TRADING RESULTS**. **Do not risk money that you are afraid to lose**. There might be **bugs** in the code - this software DOES NOT come with **ANY warranty**.
